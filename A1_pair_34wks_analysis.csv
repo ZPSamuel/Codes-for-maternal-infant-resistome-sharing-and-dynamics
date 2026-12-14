@@ -1,0 +1,153 @@
+family,maternal_sample_id,infant_sample_id,infant_week,microbiome_group,delivery_mode,maternal_ARG_richness,infant_ARG_richness,shared_ARGs,maternal_only_ARGs,infant_only_ARGs,maternal_to_infant_overlap,infant_explained_by_maternal,jaccard_similarity,antibiotics_in_labour,labour_onset,breastfeeding_1_month
+PB001,PB001_34wks,PC001_1m,1m,Stable,Vaginal,3,60,1,2,59,0.333333333,0.016666667,0.016129032,No,Spontaneous,Formula_only
+PB001,PB001_34wks,PC001_1w,1w,Stable,Vaginal,3,23,0,3,23,0,0,0,No,Spontaneous,Formula_only
+PB004,PB004_34wks,PC004_1m,1m,Stable,Vaginal,6,34,0,6,34,0,0,0,No,Spontaneous,Breastmilk_only
+PB004,PB004_34wks,PC004_1w,1w,Stable,Vaginal,6,43,0,6,43,0,0,0,No,Spontaneous,Breastmilk_only
+PB006,PB006_34wks,PC006_1m,1m,Stable,Caesarian,3,54,1,2,53,0.333333333,0.018518519,0.017857143,Yes,CS as primary,Breastmilk_only
+PB006,PB006_34wks,PC006_1w,1w,Stable,Caesarian,3,2,0,3,2,0,0,0,Yes,CS as primary,Breastmilk_only
+PB007,PB007_34wks,PC007_1m,1m,Stable,Vaginal,3,65,1,2,64,0.333333333,0.015384615,0.014925373,No,Spontaneous,Formula_only
+PB007,PB007_34wks,PC007_1w,1w,Stable,Vaginal,3,3,0,3,3,0,0,0,No,Spontaneous,Formula_only
+PB011,PB011_34wks,PC011_1w,1w,Stable,Vaginal,7,22,2,5,20,0.285714286,0.090909091,0.074074074,No,Spontaneous,Formula_only
+PB014,PB014_34wks,PC014_1m,1m,Shifted,Vaginal,5,52,1,4,51,0.2,0.019230769,0.017857143,No,Induced,Formula_only
+PB014,PB014_34wks,PC014_1w,1w,Shifted,Vaginal,5,53,0,5,53,0,0,0,No,Induced,Formula_only
+PB016,PB016_34wks,PC016_1m,1m,Stable,Caesarian,2,56,1,1,55,0.5,0.017857143,0.01754386,Yes,CS as primary,Formula_only
+PB017,PB017_34wks,PC017_1m,1m,Shifted,Caesarian,31,53,11,20,42,0.35483871,0.20754717,0.150684932,Yes,CS as primary,Breastmilk_and_formula
+PB017,PB017_34wks,PC017_1w,1w,Shifted,Caesarian,31,57,10,21,47,0.322580645,0.175438596,0.128205128,Yes,CS as primary,Breastmilk_and_formula
+PB019,PB019_34wks,PC019_1w,1w,Stable,Vaginal,8,8,1,7,7,0.125,0.125,0.066666667,No,Spontaneous,NA
+PB021,PB021_34wks,PC021_1m,1m,Stable,Vaginal,8,52,3,5,49,0.375,0.057692308,0.052631579,No,Spontaneous,Breastmilk_only
+PB021,PB021_34wks,PC021_1w,1w,Stable,Vaginal,8,4,0,8,4,0,0,0,No,Spontaneous,Breastmilk_only
+PB022,PB022_34wks,PC022_1m,1m,Stable,Vaginal,6,43,1,5,42,0.166666667,0.023255814,0.020833333,No,Spontaneous,Breastmilk_only
+PB026,PB026_34wks,PC026_1m,1m,Shifted,Caesarian,5,5,0,5,5,0,0,0,Yes,Induced,Breastmilk_only
+PB026,PB026_34wks,PC026_1w,1w,Shifted,Caesarian,5,15,2,3,13,0.4,0.133333333,0.111111111,Yes,Induced,Breastmilk_only
+PB031,PB031_34wks,PC031_1w,1w,Stable,Caesarian,6,93,3,3,90,0.5,0.032258065,0.03125,Yes,CS as primary,Formula_only
+PB034,PB034_34wks,PC034_1m,1m,Shifted,Vaginal,4,51,2,2,49,0.5,0.039215686,0.037735849,No,Spontaneous,Breastmilk_and_formula
+PB035,PB035_34wks,PC035_1m,1m,Shifted,Vaginal,5,49,2,3,47,0.4,0.040816327,0.038461538,No,Spontaneous,Breastmilk_only
+PB035,PB035_34wks,PC035_1w,1w,Shifted,Vaginal,5,13,0,5,13,0,0,0,No,Spontaneous,Breastmilk_only
+PB036,PB036_34wks,PC036_1m,1m,Stable,Vaginal,4,57,1,3,56,0.25,0.01754386,0.016666667,No,Induced,Formula_only
+PB038,PB038_34wks,PC038_1m,1m,Shifted,Vaginal,8,30,3,5,27,0.375,0.1,0.085714286,No,Spontaneous,Breastmilk_only
+PB038,PB038_34wks,PC038_1w,1w,Shifted,Vaginal,8,55,4,4,51,0.5,0.072727273,0.06779661,No,Spontaneous,Breastmilk_only
+PB042,PB042_34wks,PC042_1w,1w,Stable,Vaginal,2,13,0,2,13,0,0,0,No,Induced,NA
+PB044,PB044_34wks,PC044_1m,1m,Stable,Caesarian,3,54,1,2,53,0.333333333,0.018518519,0.017857143,Yes,Induced,Breastmilk_only
+PB044,PB044_34wks,PC044_1w,1w,Stable,Caesarian,3,54,1,2,53,0.333333333,0.018518519,0.017857143,Yes,Induced,Breastmilk_only
+PB049,PB049_34wks,PC049_1m,1m,Shifted,Vaginal,8,58,5,3,53,0.625,0.086206897,0.081967213,No,Spontaneous,Breastmilk_only
+PB049,PB049_34wks,PC049_1w,1w,Shifted,Vaginal,8,45,2,6,43,0.25,0.044444444,0.039215686,No,Spontaneous,Breastmilk_only
+PB052,PB052_34wks,PC052_1m,1m,Stable,Caesarian,8,56,1,7,55,0.125,0.017857143,0.015873016,Yes,CS as primary,Breastmilk_and_formula
+PB052,PB052_34wks,PC052_1w,1w,Stable,Caesarian,8,44,4,4,40,0.5,0.090909091,0.083333333,Yes,CS as primary,Breastmilk_and_formula
+PB053,PB053_34wks,PC053_1m,1m,Stable,Vaginal,5,60,2,3,58,0.4,0.033333333,0.031746032,Yes,Spontaneous,Formula_only
+PB053,PB053_34wks,PC053_1w,1w,Stable,Vaginal,5,50,0,5,50,0,0,0,Yes,Spontaneous,Formula_only
+PB057,PB057_34wks,PC057_1m,1m,Stable,Vaginal,10,57,2,8,55,0.2,0.035087719,0.030769231,No,Spontaneous,Breastmilk_only
+PB057,PB057_34wks,PC057_1w,1w,Stable,Vaginal,10,72,4,6,68,0.4,0.055555556,0.051282051,No,Spontaneous,Breastmilk_only
+PB058,PB058_34wks,PC058_1m,1m,Stable,Vaginal,7,54,2,5,52,0.285714286,0.037037037,0.033898305,No,Spontaneous,Breastmilk_only
+PB058,PB058_34wks,PC058_1w,1w,Stable,Vaginal,7,73,3,4,70,0.428571429,0.04109589,0.038961039,No,Spontaneous,Breastmilk_only
+PB059,PB059_34wks,PC059_1m,1m,Shifted,Vaginal,8,65,4,4,61,0.5,0.061538462,0.057971014,No,Spontaneous,Breastmilk_only
+PB061,PB061_34wks,PC061_1m,1m,Stable,Vaginal,5,45,2,3,43,0.4,0.044444444,0.041666667,Yes,Spontaneous,Breastmilk_only
+PB061,PB061_34wks,PC061_1w,1w,Stable,Vaginal,5,71,3,2,68,0.6,0.042253521,0.04109589,Yes,Spontaneous,Breastmilk_only
+PB063,PB063_34wks,PC063_1m,1m,Shifted,Vaginal,8,52,3,5,49,0.375,0.057692308,0.052631579,No,Induced,Formula_only
+PB063,PB063_34wks,PC063_1w,1w,Shifted,Vaginal,8,61,2,6,59,0.25,0.032786885,0.029850746,No,Induced,Formula_only
+PB064,PB064_34wks,PC064_1m,1m,Shifted,Vaginal,7,56,3,4,53,0.428571429,0.053571429,0.05,No,Spontaneous,Breastmilk_only
+PB065,PB065_34wks,PC065_1m,1m,Stable,Vaginal,4,45,0,4,45,0,0,0,Yes,Induced,Breastmilk_only
+PB065,PB065_34wks,PC065_1w,1w,Stable,Vaginal,4,30,0,4,30,0,0,0,Yes,Induced,Breastmilk_only
+PB066,PB066_34wks,PC066_1m,1m,Shifted,Vaginal,10,60,4,6,56,0.4,0.066666667,0.060606061,Yes,Induced,Breastmilk_and_formula
+PB066,PB066_34wks,PC066_1w,1w,Shifted,Vaginal,10,3,0,10,3,0,0,0,Yes,Induced,Breastmilk_and_formula
+PB067,PB067_34wks,PC067_1m,1m,Stable,Caesarian,8,52,2,6,50,0.25,0.038461538,0.034482759,Yes,CS as primary,Breastmilk_and_formula
+PB067,PB067_34wks,PC067_1w,1w,Stable,Caesarian,8,28,2,6,26,0.25,0.071428571,0.058823529,Yes,CS as primary,Breastmilk_and_formula
+PB069,PB069_34wks,PC069_1w,1w,Stable,Vaginal,3,18,0,3,18,0,0,0,No,Spontaneous,NA
+PB072,PB072_34wks,PC072_1m,1m,Shifted,Vaginal,7,40,5,2,35,0.714285714,0.125,0.119047619,No,Spontaneous,Breastmilk_only
+PB072,PB072_34wks,PC072_1w,1w,Shifted,Vaginal,7,23,3,4,20,0.428571429,0.130434783,0.111111111,No,Spontaneous,Breastmilk_only
+PB073,PB073_34wks,PC073_1m,1m,Shifted,Caesarian,11,34,4,7,30,0.363636364,0.117647059,0.097560976,Yes,CS as primary,Breastmilk_only
+PB073,PB073_34wks,PC073_1w,1w,Shifted,Caesarian,11,9,1,10,8,0.090909091,0.111111111,0.052631579,Yes,CS as primary,Breastmilk_only
+PB074,PB074_34wks,PC074_1m,1m,Stable,Vaginal,4,20,0,4,20,0,0,0,No,Induced,Breastmilk_only
+PB074,PB074_34wks,PC074_1w,1w,Stable,Vaginal,4,8,0,4,8,0,0,0,No,Induced,Breastmilk_only
+PB080,PB080_34wks,PC080_1m,1m,Stable,Vaginal,5,52,0,5,52,0,0,0,Yes,Induced,Formula_only
+PB080,PB080_34wks,PC080_1w,1w,Stable,Vaginal,5,61,0,5,61,0,0,0,Yes,Induced,Formula_only
+PB082,PB082_34wks,PC082_1m,1m,Stable,Vaginal,4,60,1,3,59,0.25,0.016666667,0.015873016,Yes,Induced,Breastmilk_only
+PB082,PB082_34wks,PC082_1w,1w,Stable,Vaginal,4,26,0,4,26,0,0,0,Yes,Induced,Breastmilk_only
+PB084,PB084_34wks,PC084_1w,1w,Stable,Caesarian,4,19,1,3,18,0.25,0.052631579,0.045454545,No,Spontaneous,Formula_only
+PB085,PB085_34wks,PC085_1w,1w,Shifted,Caesarian,12,10,1,11,9,0.083333333,0.1,0.047619048,Yes,CS as primary,Formula_only
+PB088,PB088_34wks,PC088_1w,1w,Shifted,Vaginal,10,50,3,7,47,0.3,0.06,0.052631579,No,Induced (Oligo @ T+12),NA
+PB089,PB089_34wks,PC089_1m,1m,Shifted,Vaginal,6,64,5,1,59,0.833333333,0.078125,0.076923077,No,Induced,Formula_only
+PB089,PB089_34wks,PC089_1w,1w,Shifted,Vaginal,6,29,3,3,26,0.5,0.103448276,0.09375,No,Induced,Formula_only
+PB090,PB090_34wks,PC090_1m,1m,Stable,Vaginal,6,66,2,4,64,0.333333333,0.03030303,0.028571429,No,Spontaneous,Breastmilk_only
+PB090,PB090_34wks,PC090_1w,1w,Stable,Vaginal,6,3,0,6,3,0,0,0,No,Spontaneous,Breastmilk_only
+PB092,PB092_34wks,PC092_1m,1m,Stable,Vaginal,3,64,1,2,63,0.333333333,0.015625,0.015151515,No,Spontaneous,Formula_only
+PB092,PB092_34wks,PC092_1w,1w,Stable,Vaginal,3,3,0,3,3,0,0,0,No,Spontaneous,Formula_only
+PB093,PB093_34wks,PC093_1m,1m,Stable,Vaginal,3,54,2,1,52,0.666666667,0.037037037,0.036363636,No,Spontaneous,Breastmilk_only
+PB094,PB094_34wks,PC094_1m,1m,Shifted,Caesarian,10,20,4,6,16,0.4,0.2,0.153846154,Yes,CS as primary,Formula_only
+PB094,PB094_34wks,PC094_1w,1w,Shifted,Caesarian,10,12,1,9,11,0.1,0.083333333,0.047619048,Yes,CS as primary,Formula_only
+PB095,PB095_34wks,PC095_1m,1m,Shifted,Vaginal,9,61,4,5,57,0.444444444,0.06557377,0.060606061,No,Spontaneous,Formula_only
+PB095,PB095_34wks,PC095_1w,1w,Shifted,Vaginal,9,46,2,7,44,0.222222222,0.043478261,0.037735849,No,Spontaneous,Formula_only
+PB096,PB096_34wks,PC096_1m,1m,Shifted,Vaginal,6,68,0,6,68,0,0,0,No,Spontaneous,Breastmilk_and_formula
+PB096,PB096_34wks,PC096_1w,1w,Shifted,Vaginal,6,1,0,6,1,0,0,0,No,Spontaneous,Breastmilk_and_formula
+PB097,PB097_34wks,PC097_1m,1m,Shifted,Vaginal,12,47,4,8,43,0.333333333,0.085106383,0.072727273,No,Spontaneous,Breastmilk_only
+PB097,PB097_34wks,PC097_1w,1w,Shifted,Vaginal,12,48,1,11,47,0.083333333,0.020833333,0.016949153,No,Spontaneous,Breastmilk_only
+PB098,PB098_34wks,PC098_1m,1m,Stable,Vaginal,9,16,1,8,15,0.111111111,0.0625,0.041666667,No,Induced,Breastmilk_only
+PB098,PB098_34wks,PC098_1w,1w,Stable,Vaginal,9,21,0,9,21,0,0,0,No,Induced,Breastmilk_only
+PB099,PB099_34wks,PC099_1m,1m,Stable,Caesarian,11,61,3,8,58,0.272727273,0.049180328,0.043478261,Yes,Spontaneous,Formula_only
+PB099,PB099_34wks,PC099_1w,1w,Stable,Caesarian,11,25,0,11,25,0,0,0,Yes,Spontaneous,Formula_only
+PB100,PB100_34wks,PC100_1m,1m,Stable,Caesarian,5,53,2,3,51,0.4,0.037735849,0.035714286,Yes,CS as primary,Formula_only
+PB100,PB100_34wks,PC100_1w,1w,Stable,Caesarian,5,55,2,3,53,0.4,0.036363636,0.034482759,Yes,CS as primary,Formula_only
+PB102,PB102_34wks,PC102_1m,1m,Stable,Vaginal,7,63,2,5,61,0.285714286,0.031746032,0.029411765,No,Spontaneous,NA
+PB102,PB102_34wks,PC102_1w,1w,Stable,Vaginal,7,71,4,3,67,0.571428571,0.056338028,0.054054054,No,Spontaneous,NA
+PB103,PB103_34wks,PC103_1m,1m,Stable,Vaginal,2,45,0,2,45,0,0,0,No,Spontaneous,Breastmilk_only
+PB103,PB103_34wks,PC103_1w,1w,Stable,Vaginal,2,64,0,2,64,0,0,0,No,Spontaneous,Breastmilk_only
+PB104,PB104_34wks,PC104_1m,1m,Stable,Vaginal,8,63,2,6,61,0.25,0.031746032,0.028985507,No,Spontaneous,Formula_only
+PB104,PB104_34wks,PC104_1w,1w,Stable,Vaginal,8,7,1,7,6,0.125,0.142857143,0.071428571,No,Spontaneous,Formula_only
+PB105,PB105_34wks,PC105_1m,1m,Shifted,Vaginal,8,62,4,4,58,0.5,0.064516129,0.060606061,No,Spontaneous,Breastmilk_and_formula
+PB105,PB105_34wks,PC105_1w,1w,Shifted,Vaginal,8,17,3,5,14,0.375,0.176470588,0.136363636,No,Spontaneous,Breastmilk_and_formula
+PB106,PB106_34wks,PC106_1m,1m,Shifted,Vaginal,8,53,4,4,49,0.5,0.075471698,0.070175439,No,Induced,Formula_only
+PB108,PB108_34wks,PC108_1m,1m,Stable,Vaginal,6,53,1,5,52,0.166666667,0.018867925,0.017241379,No,Spontaneous,Breastmilk_only
+PB108,PB108_34wks,PC108_1w,1w,Stable,Vaginal,6,17,1,5,16,0.166666667,0.058823529,0.045454545,No,Spontaneous,Breastmilk_only
+PB109,PB109_34wks,PC109_1m,1m,Shifted,Vaginal,6,56,4,2,52,0.666666667,0.071428571,0.068965517,No,Induced,Formula_only
+PB109,PB109_34wks,PC109_1w,1w,Shifted,Vaginal,6,86,4,2,82,0.666666667,0.046511628,0.045454545,No,Induced,Formula_only
+PB110,PB110_34wks,PC110_1m,1m,Stable,Vaginal,9,50,2,7,48,0.222222222,0.04,0.035087719,No,Induced,Breastmilk_only
+PB110,PB110_34wks,PC110_1w,1w,Stable,Vaginal,9,71,4,5,67,0.444444444,0.056338028,0.052631579,No,Induced,Breastmilk_only
+PB111,PB111_34wks,PC111_1w,1w,Stable,Vaginal,4,69,3,1,66,0.75,0.043478261,0.042857143,No,Spontaneous,Breastmilk_only
+PB112,PB112_34wks,PC112_1m,1m,Shifted,Vaginal,4,51,2,2,49,0.5,0.039215686,0.037735849,No,Spontaneous,Breastmilk_only
+PB112,PB112_34wks,PC112_1w,1w,Shifted,Vaginal,4,49,3,1,46,0.75,0.06122449,0.06,No,Spontaneous,Breastmilk_only
+PB114,PB114_34wks,PC114_1m,1m,Stable,Vaginal,2,55,1,1,54,0.5,0.018181818,0.017857143,No,Spontaneous,Breastmilk_only
+PB114,PB114_34wks,PC114_1w,1w,Stable,Vaginal,2,75,1,1,74,0.5,0.013333333,0.013157895,No,Spontaneous,Breastmilk_only
+PB115,PB115_34wks,PC115_1m,1m,Stable,Vaginal,4,21,1,3,20,0.25,0.047619048,0.041666667,No,Spontaneous,Breastmilk_only
+PB116,PB116_34wks,PC116_1m,1m,Shifted,Vaginal,6,59,3,3,56,0.5,0.050847458,0.048387097,No,Spontaneous,Formula_only
+PB116,PB116_34wks,PC116_1w,1w,Shifted,Vaginal,6,11,0,6,11,0,0,0,No,Spontaneous,Formula_only
+PB117,PB117_34wks,PC117_1m,1m,Stable,Vaginal,4,63,2,2,61,0.5,0.031746032,0.030769231,No,Spontaneous,Breastmilk_and_formula
+PB118,PB118_34wks,PC118_1w,1w,Stable,Vaginal,7,64,2,5,62,0.285714286,0.03125,0.028985507,No,Spontaneous,Breastmilk_only
+PB119,PB119_34wks,PC119_1m,1m,Stable,Vaginal,7,28,2,5,26,0.285714286,0.071428571,0.060606061,No,Spontaneous,Breastmilk_only
+PB121,PB121_34wks,PC121_1w,1w,Stable,Vaginal,10,15,1,9,14,0.1,0.066666667,0.041666667,Yes,Induced,Breastmilk_and_formula
+PB122,PB122_34wks,PC122_1m,1m,Shifted,Caesarian,17,49,7,10,42,0.411764706,0.142857143,0.118644068,Yes,Emergency LSCS,Breastmilk_only
+PB123,PB123_34wks,PC123_1w,1w,Stable,Vaginal,5,13,0,5,13,0,0,0,No,Spontaneous,Breastmilk_and_formula
+PB127,PB127_34wks,PC127_1m,1m,Shifted,Vaginal,12,43,3,9,40,0.25,0.069767442,0.057692308,No,Spontaneous,Formula_only
+PB127,PB127_34wks,PC127_1w,1w,Shifted,Vaginal,12,17,2,10,15,0.166666667,0.117647059,0.074074074,No,Spontaneous,Formula_only
+PB128,PB128_34wks,PC128_1m,1m,Shifted,Caesarian,7,56,5,2,51,0.714285714,0.089285714,0.086206897,Yes,Induced,Formula_only
+PB128,PB128_34wks,PC128_1w,1w,Shifted,Caesarian,7,56,2,5,54,0.285714286,0.035714286,0.032786885,Yes,Induced,Formula_only
+PB129,PB129_34wks,PC129_1m,1m,Stable,Vaginal,4,69,0,4,69,0,0,0,No,Spontaneous,Breastmilk_and_formula
+PB129,PB129_34wks,PC129_1w,1w,Stable,Vaginal,4,73,0,4,73,0,0,0,No,Spontaneous,Breastmilk_and_formula
+PB130,PB130_34wks,PC130_1w,1w,Shifted,Vaginal,12,69,4,8,65,0.333333333,0.057971014,0.051948052,No,Spontaneous,Breastmilk_only
+PB131,PB131_34wks,PC131_1m,1m,Shifted,Vaginal,21,44,12,9,32,0.571428571,0.272727273,0.226415094,Yes,Induced,Breastmilk_only
+PB131,PB131_34wks,PC131_1w,1w,Shifted,Vaginal,21,18,1,20,17,0.047619048,0.055555556,0.026315789,Yes,Induced,Breastmilk_only
+PB132,PB132_34wks,PC132_1m,1m,Shifted,Vaginal,4,47,0,4,47,0,0,0,Yes,Induced,Breastmilk_only
+PB132,PB132_34wks,PC132_1w,1w,Shifted,Vaginal,4,50,0,4,50,0,0,0,Yes,Induced,Breastmilk_only
+PB134,PB134_34wks,PC134_1m,1m,Stable,Vaginal,8,41,1,7,40,0.125,0.024390244,0.020833333,No,Spontaneous,Breastmilk_only
+PB135,PB135_34wks,PC135_1m,1m,Stable,Vaginal,6,53,1,5,52,0.166666667,0.018867925,0.017241379,No,Spontaneous,Formula_only
+PB135,PB135_34wks,PC135_1w,1w,Stable,Vaginal,6,38,1,5,37,0.166666667,0.026315789,0.023255814,No,Spontaneous,Formula_only
+PB136,PB136_34wks,PC136_1m,1m,Shifted,Vaginal,10,59,2,8,57,0.2,0.033898305,0.029850746,No,Induced,Breastmilk_and_formula
+PB136,PB136_34wks,PC136_1w,1w,Shifted,Vaginal,10,76,3,7,73,0.3,0.039473684,0.036144578,No,Induced,Breastmilk_and_formula
+PB137,PB137_34wks,PC137_1m,1m,Shifted,Vaginal,9,54,8,1,46,0.888888889,0.148148148,0.145454545,No,Spontaneous,Breastmilk_only
+PB137,PB137_34wks,PC137_1w,1w,Shifted,Vaginal,9,43,6,3,37,0.666666667,0.139534884,0.130434783,No,Spontaneous,Breastmilk_only
+PB139,PB139_34wks,PC139_1m,1m,Stable,Vaginal,7,55,1,6,54,0.142857143,0.018181818,0.016393443,Yes,Spontaneous,Breastmilk_only
+PB139,PB139_34wks,PC139_1w,1w,Stable,Vaginal,7,40,1,6,39,0.142857143,0.025,0.02173913,Yes,Spontaneous,Breastmilk_only
+PB140,PB140_34wks,PC140_1m,1m,Stable,Caesarian,4,47,1,3,46,0.25,0.021276596,0.02,Yes,CS as primary,Formula_only
+PB140,PB140_34wks,PC140_1w,1w,Stable,Caesarian,4,38,0,4,38,0,0,0,Yes,CS as primary,Formula_only
+PB141,PB141_34wks,PC141_1m,1m,Stable,Vaginal,10,17,3,7,14,0.3,0.176470588,0.125,No,Spontaneous,Breastmilk_and_formula
+PB141,PB141_34wks,PC141_1w,1w,Stable,Vaginal,10,24,3,7,21,0.3,0.125,0.096774194,No,Spontaneous,Breastmilk_and_formula
+PB152,PB152_34wks,PC152_1m,1m,Stable,Vaginal,4,69,2,2,67,0.5,0.028985507,0.028169014,No,Spontaneous,Breastmilk_only
+PB152,PB152_34wks,PC152_1w,1w,Stable,Vaginal,4,70,1,3,69,0.25,0.014285714,0.01369863,No,Spontaneous,Breastmilk_only
+PB153,PB153_34wks,PC153_1m,1m,Shifted,Vaginal,3,52,2,1,50,0.666666667,0.038461538,0.037735849,No,Spontaneous,Breastmilk_and_formula
+PB153,PB153_34wks,PC153_1w,1w,Shifted,Vaginal,3,26,1,2,25,0.333333333,0.038461538,0.035714286,No,Spontaneous,Breastmilk_and_formula
+PB154,PB154_34wks,PC154_1m,1m,Shifted,Vaginal,12,68,4,8,64,0.333333333,0.058823529,0.052631579,No,Spontaneous,Breastmilk_and_formula
+PB154,PB154_34wks,PC154_1w,1w,Shifted,Vaginal,12,56,1,11,55,0.083333333,0.017857143,0.014925373,No,Spontaneous,Breastmilk_and_formula
+PB155,PB155_34wks,PC155_1m,1m,Shifted,Vaginal,6,53,2,4,51,0.333333333,0.037735849,0.035087719,No,Spontaneous,Formula_only
+PB155,PB155_34wks,PC155_1w,1w,Shifted,Vaginal,6,16,1,5,15,0.166666667,0.0625,0.047619048,No,Spontaneous,Formula_only
+PB156,PB156_34wks,PC156_1m,1m,Stable,Vaginal,5,48,1,4,47,0.2,0.020833333,0.019230769,No,Spontaneous,Breastmilk_only
+PB156,PB156_34wks,PC156_1w,1w,Stable,Vaginal,5,68,2,3,66,0.4,0.029411765,0.028169014,No,Spontaneous,Breastmilk_only
+PB157,PB157_34wks,PC157_1m,1m,Stable,Caesarian,7,49,2,5,47,0.285714286,0.040816327,0.037037037,Yes,Induced,Breastmilk_and_formula
+PB157,PB157_34wks,PC157_1w,1w,Stable,Caesarian,7,50,1,6,49,0.142857143,0.02,0.017857143,Yes,Induced,Breastmilk_and_formula
